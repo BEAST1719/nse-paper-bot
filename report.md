@@ -1,9 +1,9 @@
-# Paper report - 2026-11-26
+# Paper report - 2026-11-27
 
 ```
-Days simulated : 15 (~0.1 yrs)
-Strategy return: 6.5%   CAGR 186.9%   Max drawdown -1.2%
-Nifty50 buy&hold: 12.3%   (the bar your bot must beat)
+Days simulated : 16 (~0.1 yrs)
+Strategy return: 5.6%   CAGR 136.4%   Max drawdown -1.2%
+Nifty50 buy&hold: 11.1%   (the bar your bot must beat)
 Trades: 1   Win rate 0%   Avg trade -5.27%
 ```
 
@@ -20,6 +20,7 @@ Trades: 1   Win rate 0%   Avg trade -5.27%
 - GAIL.NS: 522 @ 190.83 (since 2026-11-19)
 
 ## Orders for tomorrow's open
+- SELL BHARTIARTL.NS
 
 ## Last 10 trades
      sym entry_date  exit_date  entry   exit  qty  pnl_pct
