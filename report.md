@@ -1,10 +1,10 @@
-# Paper report - 2026-12-02
+# Paper report - 2026-12-03
 
 ```
-Days simulated : 17 (~0.1 yrs)
-Strategy return: 7.2%   CAGR 180.6%   Max drawdown -1.2%
-Nifty50 buy&hold: 11.1%   (the bar your bot must beat)
-Trades: 2   Win rate 50%   Avg trade -1.89%
+Days simulated : 18 (~0.1 yrs)
+Strategy return: 7.8%   CAGR 186.7%   Max drawdown -1.2%
+Nifty50 buy&hold: 11.3%   (the bar your bot must beat)
+Trades: 3   Win rate 67%   Avg trade -1.16%
 ```
 
 ## Open positions
@@ -14,15 +14,15 @@ Trades: 2   Win rate 50%   Avg trade -1.89%
 - TRENT.NS: 32 @ 3044.52 (since 2026-11-03)
 - TATACONSUM.NS: 96 @ 1030.51 (since 2026-11-03)
 - POWERGRID.NS: 377 @ 264.78 (since 2026-11-03)
-- DRREDDY.NS: 73 @ 1360.68 (since 2026-11-04)
 - DLF.NS: 141 @ 708.35 (since 2026-11-04)
 - GAIL.NS: 522 @ 190.83 (since 2026-11-19)
+- HAL.NS: 19 @ 5482.74 (since 2026-12-03)
 
 ## Orders for tomorrow's open
-- SELL DRREDDY.NS
-- BUY HAL.NS
+- BUY BEL.NS
 
 ## Last 10 trades
           sym entry_date  exit_date   entry    exit  qty  pnl_pct
      WIPRO.NS 2026-11-03 2026-11-18  198.10  188.11  504    -5.27
 BHARTIARTL.NS 2026-11-04 2026-12-02 2061.33 2096.95   48     1.48
+   DRREDDY.NS 2026-11-04 2026-12-03 1360.68 1368.32   73     0.32
