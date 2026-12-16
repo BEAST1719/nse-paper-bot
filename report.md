@@ -1,9 +1,9 @@
-# Paper report - 2026-12-15
+# Paper report - 2026-12-16
 
 ```
-Days simulated : 23 (~0.1 yrs)
-Strategy return: 8.2%   CAGR 137.8%   Max drawdown -1.2%
-Nifty50 buy&hold: 12.6%   (the bar your bot must beat)
+Days simulated : 24 (~0.1 yrs)
+Strategy return: 8.3%   CAGR 130.3%   Max drawdown -1.2%
+Nifty50 buy&hold: 11.9%   (the bar your bot must beat)
 Trades: 3   Win rate 67%   Avg trade -1.16%
 ```
 
@@ -20,6 +20,7 @@ Trades: 3   Win rate 67%   Avg trade -1.16%
 - BEL.NS: 226 @ 424.41 (since 2026-12-04)
 
 ## Orders for tomorrow's open
+- SELL GAIL.NS
 
 ## Last 10 trades
           sym entry_date  exit_date   entry    exit  qty  pnl_pct
