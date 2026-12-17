@@ -1,9 +1,9 @@
-# Paper report - 2026-12-15
+# Paper report - 2026-12-17
 
 ```
-Days simulated : 24 (~0.1 yrs)
-Strategy return: 8.3%   CAGR 130.3%   Max drawdown -1.2%
-Nifty50 buy&hold: 12.4%   (the bar your bot must beat)
+Days simulated : 25 (~0.1 yrs)
+Strategy return: 8.8%   CAGR 133.8%   Max drawdown -1.2%
+Nifty50 buy&hold: 11.3%   (the bar your bot must beat)
 Trades: 4   Win rate 75%   Avg trade -0.09%
 ```
 
@@ -17,9 +17,9 @@ Trades: 4   Win rate 75%   Avg trade -0.09%
 - DLF.NS: 141 @ 708.35 (since 2026-11-04)
 - HAL.NS: 19 @ 5482.74 (since 2026-12-03)
 - BEL.NS: 226 @ 424.41 (since 2026-12-04)
+- EICHERMOT.NS: 12 @ 8404.20 (since 2026-12-17)
 
 ## Orders for tomorrow's open
-- BUY EICHERMOT.NS
 
 ## Last 10 trades
           sym entry_date  exit_date   entry    exit  qty  pnl_pct
