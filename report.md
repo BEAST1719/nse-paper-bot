@@ -1,9 +1,9 @@
-# Paper report - 2026-12-17
+# Paper report - 2026-12-18
 
 ```
-Days simulated : 25 (~0.1 yrs)
-Strategy return: 8.8%   CAGR 133.8%   Max drawdown -1.2%
-Nifty50 buy&hold: 11.3%   (the bar your bot must beat)
+Days simulated : 26 (~0.1 yrs)
+Strategy return: 8.8%   CAGR 126.3%   Max drawdown -1.2%
+Nifty50 buy&hold: 11.6%   (the bar your bot must beat)
 Trades: 4   Win rate 75%   Avg trade -0.09%
 ```
 
