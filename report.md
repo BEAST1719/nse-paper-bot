@@ -1,9 +1,9 @@
-# Paper report - 2026-12-28
+# Paper report - 2026-12-29
 
 ```
-Days simulated : 30 (~0.1 yrs)
-Strategy return: 8.7%   CAGR 101.8%   Max drawdown -1.2%
-Nifty50 buy&hold: 10.1%   (the bar your bot must beat)
+Days simulated : 31 (~0.1 yrs)
+Strategy return: 8.1%   CAGR 87.8%   Max drawdown -1.2%
+Nifty50 buy&hold: 9.6%   (the bar your bot must beat)
 Trades: 4   Win rate 75%   Avg trade -0.09%
 ```
 
@@ -20,6 +20,8 @@ Trades: 4   Win rate 75%   Avg trade -0.09%
 - EICHERMOT.NS: 12 @ 8404.20 (since 2026-12-17)
 
 ## Orders for tomorrow's open
+- SELL TATACONSUM.NS
+- SELL BEL.NS
 
 ## Last 10 trades
           sym entry_date  exit_date   entry    exit  qty  pnl_pct
